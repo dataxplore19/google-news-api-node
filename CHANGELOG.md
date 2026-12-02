@@ -2,6 +2,10 @@
 
 Updates to the [Google News Scraper](https://apify.com/data_xplorer/google-news-scraper-fast?fpr=6vi1cs) Actor used by this repository. Click **Watch > Custom > Releases** at the top of the page to be notified of new ones.
 
+## Actor v3.4 (2026-12-02)
+
+- Server mode: faster shutdown when the server is no longer in use.
+
 ## Actor v3.3 (2026-12-02)
 
 - New: instant Google News API. Call `https://data-xplorer--google-news-scraper-fast.apify.actor/search?keyword=bitcoin` (or `/topic?topic=BUSINESS`) with your Apify token in the `Authorization: Bearer` header and get the articles directly in the JSON response, usually in 1 to 5 seconds, with no run to start and no dataset to read.
