@@ -2,6 +2,13 @@
 
 Updates to the [Google News Scraper](https://apify.com/data_xplorer/google-news-scraper-fast?fpr=6vi1cs) Actor used by this repository. Click **Watch > Custom > Releases** at the top of the page to be notified of new ones.
 
+## Actor v3.5 (2026-12-15)
+
+- Faster images and descriptions: article pages are now read directly first, with your proxy as a fallback for the sites that refuse it, so a slow proxy address no longer slows the whole run. If you choose a proxy country, pages are still read through that country first.
+- Fewer missing images: article links that Google briefly refuses to resolve are retried once at the end of the batch.
+- Logs: the number of date windows shown at the end of a keyword is now exact.
+- No change to the input, the output or this repository's scripts.
+
 ## Actor v3.4 (2026-12-02)
 
 - Server mode: faster shutdown when the server is no longer in use.
